@@ -1,1 +1,1 @@
-# git-practice
+# 병합용 브랜치
